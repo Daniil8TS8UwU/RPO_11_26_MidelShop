@@ -1,6 +1,7 @@
 #ifndef _ACCOUNTS_HPP_
 #define _ACCOUNTS_HPP_
 
+#include "Storage.hpp"
 #include "ServiceFunctions.hpp"
 
 extern std::wstring* loginArr;
@@ -22,7 +23,6 @@ extern std::unordered_set<wchar_t> passSymbols;
 
 void ChangeAccounts();
 void CreateNewAccount();
-
 void CreateSet();
 bool CheckLogin(const std::wstring& login);
 bool CheckPass(const std::wstring& pass);

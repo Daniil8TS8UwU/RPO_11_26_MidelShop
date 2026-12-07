@@ -191,7 +191,7 @@ bool CheckLogin(const std::wstring& login)
 	}
 	else
 	{
-		std::wcout << L"////" << count << L"\n\n";
+		std::wcout << L"Слишком мало буквенных символов в логине. Минимум " << 3 << L"\n\n";
 		Sleep(2000);
 		return false;
 	}
