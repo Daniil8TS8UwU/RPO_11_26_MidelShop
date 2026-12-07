@@ -427,7 +427,9 @@ void ChangerStorage()
 
 void AddNewProduct()
 {
-	std::wstring chooseName, choose;
+	std::wstring chooseName, chooseCount, choosePrice, choose;
+	size_t count = 0;
+	double price = 0;
 
 	while (true)
 	{
@@ -443,19 +445,101 @@ void AddNewProduct()
 				Sleep(1500);
 				return;
 			}
+			if (chooseName.size() < 3 || chooseName.size() > 40)
+			{
+				std::wcout << L"Ошибка длины названия товара\nДопустимое значение от 3 до 40 символов\n\n";
+				Sleep(1500);
+				continue;
+			}
 
-			//ДОДЕЛАТЬ
+			if (!isNotSameName(chooseName, nameArr, sizeSt))
+			{
+				continue;
+			}
+			else
+			{
+				break;
+			}
 
 			while (true)
 			{
 				system("cls");
 
-				std::wcout << L"Введите колличество нового товара или ..."; //ДОДЕЛАТЬ
+				std::wcout << L"Введите кол-во нового товара или \"exit\" для выхода: ";
+				Getline(chooseCount);
+				if (chooseCount == L"exit" || chooseCount == L"Exit")
+				{
+					std::wcout << L"Отмена создания нового товара\n\n";
+					Sleep(1500);
+					return;
+				}
+
+				if (IsNumber(choosePrice))
+				{
+					price = std::stod(choosePrice);
+					if (price < 0 || price > maxPrice)
+					{
+						std::wcout << L"Некорректная цена! Максимально возмжная цена: "
+							<< maxPrice << L" рублей\n\n";
+						Sleep(2000);
+					}
+					else
+					{
+						break;
+					}
+				}
+
+
+
 			}
 
-			//ДОПОЛНИТЬ И СКОПИРОВАТЬ
+			while (true)
+			{
+				system("cls");
 
-			system("cls");
+				std::wcout << L"Новый товар: " << chooseName << L"\n";
+				std::wcout << L"Кол-во: " << count << L"\n";
+				std::wcout << L"Цена: " << price << L"\n\n";
+				std::wcout << L"Подтвердить?\n1 - Да\n2 - Нет\n\nВвод: ";
+				Getline(choose);
+
+				if (choose == L"1")
+				{
+					std::wcout << L"Расширение склада";
+					for (size_t i = 0; i < 5; i++)
+					{
+						Sleep(500);
+						std::wcout << L".";
+					}
+					Sleep(500);
+					ArrPushBack(idArr, sizeSt);
+					ArrPushBack(nameArr, sizeSt);
+					ArrPushBack(countArr, sizeSt);
+					ArrPushBack(priceArr, sizeSt);
+					sizeSt++;
+					idArr[sizeSt - 1] = sizeSt;
+					nameArr[sizeSt - 1] = chooseName;
+					countArr[sizeSt - 1] = count;
+					priceArr[sizeSt - 1] = price;
+					currentStorageSize += count;
+					std::wcout << L"\n\nТовар успешно добавлен\n";
+					Sleep(1600);
+					break;
+
+
+				}
+				else if (choose == L"2")
+				{
+					std::wcout << L"Отмена\n";
+					Sleep(1500);
+					break;
+				}
+				else
+				{
+					Error();
+				}
+			}
+
 
 
 		}
@@ -499,7 +583,7 @@ void ChangeProductName()
 					Sleep(1500);
 					continue;
 				}
-				if (IsNotSameName(chooseName, nameArr, sizeSt))
+				if (IsNotSameName(chooseName))
 				{
 					continue;
 				}
