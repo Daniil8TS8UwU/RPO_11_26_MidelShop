@@ -7,7 +7,9 @@
 extern std::wstring* loginArr;
 extern std::wstring* passArr;
 extern std::wstring* startusArr;
-extern unsigned int* userIdArr;
+extern size_t* userIdArr;
+extern double* salesArr;
+extern double* fineArr;
 
 extern size_t userSize;
 extern size_t currentId;
@@ -23,6 +25,9 @@ extern std::unordered_set<wchar_t> passSymbols;
 
 void ChangeAccounts();
 void CreateNewAccount();
+void ShowUsers(int mode = 0);
+void ChangePass();
+
 void CreateSet();
 bool CheckLogin(const std::wstring& login);
 bool CheckPass(const std::wstring& pass);
