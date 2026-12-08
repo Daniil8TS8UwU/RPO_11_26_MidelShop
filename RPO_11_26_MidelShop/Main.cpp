@@ -15,7 +15,7 @@ int main()
 
 	delete[]loginArr;
 	delete[]passArr;
-	delete[]startusArr;
+	delete[]statusArr;
 	delete[]userIdArr;
 
 	if (isStoregeCreated)

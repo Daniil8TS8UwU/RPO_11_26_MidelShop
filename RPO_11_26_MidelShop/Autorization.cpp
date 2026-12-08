@@ -61,9 +61,9 @@ bool Login()
 				if (login == loginArr[i] && pass == passArr[i])
 				{
 					std::wcout << L"\n\t= Добро пожаловать =" << loginArr[i] << L" =\n";
-					std::wcout << L"\n\t= Ваш уровень доступа: " << startusArr[i] << L" =\n";
+					std::wcout << L"\n\t= Ваш уровень доступа: " << statusArr[i] << L" =\n";
 					currentId = userIdArr[i];
-					currentStatus = startusArr[i];
+					currentStatus = statusArr[i];
 					return true;
 				}
 			}
@@ -121,15 +121,15 @@ void SuperAdminMenu()
 		}
 		else if (choose == L"7")
 		{
-			AddNewProduct();
+			ChangeAccounts();
 		}
 		else if (choose == L"8")
 		{
-			ChangeProductName();
+
 		}
 		else if (choose == L"0")
 		{
-			DeleteProduct();
+
 		}
 		else
 		{
