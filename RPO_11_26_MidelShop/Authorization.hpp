@@ -6,6 +6,7 @@
 #include "ServiceFunctions.hpp"
 #include "Account.hpp"
 #include "Storage.hpp"
+#include "Sellings.hpp"
 
 void Start();
 bool Login();

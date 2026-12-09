@@ -17,6 +17,8 @@ int main()
 	delete[]passArr;
 	delete[]statusArr;
 	delete[]userIdArr;
+	delete[]salesArr;
+	delete[]fineArr;
 
 	if (isStoregeCreated)
 	{

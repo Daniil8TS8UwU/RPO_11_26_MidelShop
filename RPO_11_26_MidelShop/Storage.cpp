@@ -79,7 +79,6 @@ void ShowStorage(int mode)
 		}
 
 		std::wcout << L"\n\n";
-		system("pause");
 	}
 	else if (mode == 1)
 	{

@@ -62,5 +62,6 @@ void ArrDeleteByIndex(ArrType*& arr, size_t arrSize, int index)
 	delete[]temp;
 }
 
+
 #endif // !_SERVICEFUNCTIONS_HPP_
 

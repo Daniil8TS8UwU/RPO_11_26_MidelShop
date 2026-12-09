@@ -1,9 +1,8 @@
 #include "Authorization.hpp"
-#include "ServiceFunctions.hpp"
-#include "Account.hpp"
 
 void Start()
 {
+	srand(time(NULL));
 	while (true)
 	{
 		if (Login())
@@ -97,11 +96,11 @@ void SuperAdminMenu()
 		
 		if (choose == L"1")
 		{
-
+			Selling();
 		}
 		else if (choose == L"2")
 		{
-			ShowStorage();
+			ShowStorage(); system("pause");
 		}
 		else if (choose == L"3")
 		{
