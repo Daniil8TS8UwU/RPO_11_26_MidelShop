@@ -1,7 +1,8 @@
 #include "Authorization.hpp"
 #include <io.h> 
 #include <fcntl.h> 
-
+#include <iostream>
+#include <string>
 
 
 int main()

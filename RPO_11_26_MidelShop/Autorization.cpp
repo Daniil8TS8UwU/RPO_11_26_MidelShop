@@ -94,23 +94,23 @@ void SuperAdminMenu()
 		std::wcout << L"\n\n\tВвод: ";
 		Getline(choose);
 		
-		if (choose == L"1")
+		if (choose == L"1" && sizeSt > 0)
 		{
 			Selling();
 		}
-		else if (choose == L"2")
+		else if (choose == L"2" && sizeSt > 0)
 		{
 			ShowStorage(); system("pause");
 		}
-		else if (choose == L"3")
+		else if (choose == L"3" && sizeSt > 0)
 		{
 			AddProduct();
 		}
-		else if (choose == L"4")
+		else if (choose == L"4" && sizeSt > 0)
 		{
 			RemoveProduct();
 		}
-		else if (choose == L"5")
+		else if (choose == L"5" && sizeSt > 0)
 		{
 			ChangePrice();
 		}

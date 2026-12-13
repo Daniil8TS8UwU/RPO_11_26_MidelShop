@@ -451,7 +451,7 @@ void AddNewProduct()
 				continue;
 			}
 
-			if (!isNotSameName(chooseName, nameArr, sizeSt))
+			if (!IsNotSameName(chooseName, nameArr, sizeSt))
 			{
 				continue;
 			}
