@@ -17,7 +17,6 @@ size_t maxPass = 20;
 size_t minPass = 8;
 
 bool isSetCreated = false;
-
 std::unordered_set<wchar_t> loginSymbols;
 std::unordered_set<wchar_t> passSymbols;
 
@@ -36,6 +35,7 @@ void ChangeAccounts()
 		system("cls");
 
 		std::wcout << L"\n\n\t\t\t= Редактирование учетных записей =\n\n";
+
 		std::wcout << L"\t1 - Создать новый аккаунт\n";
 		std::wcout << L"\t2 - Показать всех сотрудников\n";
 		std::wcout << L"\t3 - Изменить пароль\n";

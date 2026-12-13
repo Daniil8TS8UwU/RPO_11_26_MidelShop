@@ -10,7 +10,7 @@
 
 void Getline(std::wstring& str);
 bool IsNumber(const std::wstring& str);
-bool IsNotSameName(const std::wstring& chooseName); //ДОДЕЛАТЬ
+bool IsNotSameName(const int& id, size_t* idArrCheck, size_t idArrCheckSize); //ДОДЕЛАТЬ
 
 __forceinline void Error()
 {
@@ -28,7 +28,7 @@ void FillArray(ArrType* dynamicArr, ArrType* staticArr, size_t commonSize)
 	}
 }
 
-bool isNotSameName(const std::wstring& chooseName, std::wstring* nameArr, size_t commonSize);
+bool IsNotSameName(const std::wstring& chooseName, std::wstring* nameArr, size_t commonSize);
 template <class ArrType>
 void ArrPushBack(ArrType*& arr, size_t arrSize)
 {
